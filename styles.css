@@ -1,0 +1,415 @@
+```css
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --wine: #a51f45;
+  --ink: #263d54;
+  --line: #d8d8d8;
+  --stripe: #f7f7f7;
+  --muted: #647487;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.prototype-notice {
+  min-height: 32px;
+  background: #fff4d9;
+  border-bottom: 1px solid #e9d39a;
+  color: #76530f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px;
+  text-align: center;
+  font-size: 11px;
+}
+
+.prototype-notice strong {
+  font-size: 9px;
+  letter-spacing: .1em;
+  border: 1px solid #d5b45d;
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+
+.institution-header {
+  min-height: 78px;
+  border-top: 1px solid var(--wine);
+  border-bottom: 1px solid #eee;
+  background: #fff;
+}
+
+.brand-placeholder {
+  max-width: 1180px;
+  min-height: 78px;
+  margin: auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #9f2447;
+}
+
+.seal-placeholder {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border: 1px solid #c7a66b;
+  color: #b28c4d;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 700 22px Georgia, serif;
+}
+
+/* LOGOTIPO EN IMAGEN */
+.brand-main {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 0;
+  flex: 0 1 280px;
+}
+
+.brand-logo {
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  height: 55px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.brand-divider {
+  height: 39px;
+  width: 1px;
+  flex-shrink: 0;
+  background: #bd985e;
+  margin: 0 12px;
+}
+
+.secondary-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: #66736d;
+  flex-shrink: 0;
+}
+
+.secondary-brand strong {
+  font: 700 15px Georgia, serif;
+}
+
+.secondary-brand small {
+  font-size: 8px;
+  letter-spacing: .1em;
+}
+
+.page {
+  max-width: 960px;
+  margin: 26px auto 50px;
+  padding: 0 24px;
+}
+
+h1 {
+  text-align: center;
+  font: 700 31px Georgia, serif;
+  color: #34465a;
+  margin: 27px 0 50px;
+}
+
+.identity-panel {
+  width: 100%;
+}
+
+.panel-heading {
+  height: 35px;
+  background: #f7f7f7;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: #243c55;
+}
+
+.identity-content {
+  display: grid;
+  grid-template-columns: 138px minmax(0, 1fr);
+  gap: 0;
+}
+
+.photo-cell {
+  padding: 7px 10px 7px 5px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.photo-placeholder {
+  width: 120px;
+  height: 160px;
+  background: #eee;
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.photo-placeholder svg {
+  width: 100%;
+  height: 100%;
+}
+
+.photo-placeholder span {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: #555;
+  background: #ffffffbd;
+  padding: 3px;
+}
+
+.details {
+  min-width: 0;
+}
+
+.detail-row {
+  min-height: 43px;
+  padding: 9px 16px;
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) minmax(0, 1.25fr);
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.detail-row:nth-child(even) {
+  background: var(--stripe);
+}
+
+.detail-row span {
+  text-align: right;
+  padding-right: 12px;
+  color: #596c80;
+  font-weight: 300;
+}
+
+.detail-row strong {
+  font-size: 14px;
+  color: #27394b;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.sample-disclaimer {
+  margin-top: 14px;
+  border-left: 3px solid #c89a3d;
+  background: #fff9ec;
+  padding: 11px 14px;
+  color: #725b2c;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.lookup {
+  max-width: 650px;
+  margin: 36px auto 0;
+  padding: 20px 22px;
+  border: 1px solid #e0e5e9;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.lookup h2 {
+  font: 700 17px Georgia, serif;
+  margin: 0 0 6px;
+  color: #34465a;
+}
+
+.lookup p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 0 15px;
+}
+
+.lookup label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.lookup-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.lookup input {
+  height: 40px;
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #cbd4dc;
+  border-radius: 3px;
+  padding: 0 11px;
+  font-size: 13px;
+}
+
+.lookup button {
+  border: 0;
+  border-radius: 3px;
+  background: #344f68;
+  color: white;
+  padding: 0 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lookup button:hover {
+  background: #24394d;
+}
+
+.lookup small {
+  display: block;
+  margin-top: 7px;
+  color: #7b8995;
+  font-size: 10px;
+}
+
+.error {
+  color: #a51f45 !important;
+  margin-top: 10px !important;
+}
+
+footer {
+  border-top: 1px solid #e6e6e6;
+  padding: 17px 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 100%;
+  color: #7d8993;
+  font-size: 9px;
+  letter-spacing: .04em;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+@media (max-width: 650px) {
+  .institution-header {
+    height: auto;
+    min-height: 70px;
+  }
+
+  .brand-placeholder {
+    min-height: 70px;
+    padding: 10px 16px;
+    gap: 8px;
+  }
+
+  .seal-placeholder {
+    width: 34px;
+    height: 34px;
+    font-size: 17px;
+  }
+
+  .brand-main {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .brand-logo {
+    width: 100%;
+    max-width: 220px;
+    height: 48px;
+  }
+
+  .brand-divider {
+    margin: 0 5px;
+    height: 30px;
+  }
+
+  .secondary-brand strong {
+    font-size: 12px;
+  }
+
+  .secondary-brand small {
+    font-size: 6px;
+  }
+
+  .page {
+    padding: 0 12px;
+    margin-top: 18px;
+  }
+
+  h1 {
+    font-size: 25px;
+    margin: 24px 0 35px;
+  }
+
+  .identity-content {
+    grid-template-columns: 104px minmax(0, 1fr);
+  }
+
+  .photo-cell {
+    padding: 7px 6px 7px 0;
+  }
+
+  .photo-placeholder {
+    width: 92px;
+    height: 124px;
+  }
+
+  .detail-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 8px 10px;
+    min-height: 0;
+  }
+
+  .detail-row span {
+    text-align: left;
+    padding: 0;
+    font-size: 11px;
+  }
+
+  .detail-row strong {
+    font-size: 12px;
+  }
+
+  .panel-heading {
+    font-size: 13px;
+  }
+
+  .lookup {
+    padding: 17px 14px;
+  }
+
+  .lookup-controls {
+    flex-direction: column;
+  }
+
+  .lookup button {
+    height: 40px;
+  }
+
+  footer {
+    flex-direction: column;
+    padding: 14px 16px;
+  }
+}
+```

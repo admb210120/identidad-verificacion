@@ -1,0 +1,37 @@
+// Registros de demostración. No son datos de estudiantes reales ni se consultan sistemas oficiales.
+const demoRecords = {
+  "DEMO-2026-001": {
+    name: "ESTUDIANTE DE EJEMPLO",
+    program: "PROGRAMA ACADÉMICO DE EJEMPLO",
+    division: "ÁREA ACADÉMICA DE EJEMPLO",
+    status: "Registro de muestra",
+    period: "Periodo de ejemplo 2026"
+  },
+  "DEMO-2026-002": {
+    name: "PERSONA DE PRUEBA",
+    program: "LICENCIATURA DE EJEMPLO",
+    division: "DIVISIÓN DE EJEMPLO",
+    status: "Registro de muestra",
+    period: "Periodo de ejemplo 2026"
+  }
+};
+const form = document.querySelector("#lookupForm");
+const input = document.querySelector("#folio");
+const error = document.querySelector("#formError");
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  const folio = input.value.trim().toUpperCase();
+  error.hidden = true;
+  if (!demoRecords[folio]) {
+    error.textContent = folio ? "Folio no encontrado en los registros de demostración." : "Escribe un folio de demostración.";
+    error.hidden = false;
+    return;
+  }
+  const data = demoRecords[folio];
+  document.querySelector("#studentFolio").textContent = folio;
+  document.querySelector("#studentName").textContent = data.name;
+  document.querySelector("#studentProgram").textContent = data.program;
+  document.querySelector("#studentDivision").textContent = data.division;
+  document.querySelector("#studentStatus").textContent = data.status;
+  document.querySelector("#studentPeriod").textContent = data.period;
+});
